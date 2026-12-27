@@ -78,7 +78,7 @@ React • Storybook • TypeScript • Chromatic
 
 ---
 
-### 📦 [Dispatchly](https://dispatchly.netlify.app/)
+### 📦 [Rydle](https://getrydle.com/)
 
 A modern delivery management platform that enables businesses to manage orders, assign riders, and provide customers with live delivery tracking.
 
