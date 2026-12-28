@@ -14,13 +14,15 @@
 
 ## About Me 
 
-I'm a **Software Engineer** with **5 years of experience** building modern web applications across SaaS, AI, geospatial, and enterprise platforms.
+I’m a Software Engineer and Technical Founder passionate about designing and building scalable, reliable software products that solve real-world problems.
 
-My foundation is **Frontend Development**, where I specialize in building performant, accessible, and scalable applications using **React**, **TypeScript**, **Next.js**, and **SvelteKit**.
+With experience across frontend engineering, backend development, and data-intensive applications, I enjoy taking ideas from concept to implementation, designing clean architecture, building maintainable systems, and creating intuitive user experiences.
 
-More recently, I've expanded into **Backend Development**, building production APIs with **Python**, **FastAPI**, **PostgreSQL**, and **SQLAlchemy**, allowing me to own products from architecture and database design through deployment.
+I’m currently building Rydle, a delivery management platform, while also working with businesses and product teams to build software, solve technical challenges, and bring ideas to life through thoughtful engineering.
 
-I enjoy solving complex engineering problems, designing maintainable systems, and transforming ambitious ideas into products that deliver real-world value.
+I value technical excellence, continuous learning, and building products that are practical, reliable, and impactful.
+
+Always learning. Always building. 🌍✨
 
 ## 🛠️ Tech Stack
 
@@ -99,6 +101,7 @@ React • TypeScript • FastAPI • PostgreSQL • React Query • Sentry
 ## 🤝 Let's Connect 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=netlify&logoColor=white)](https://rispermutinda.org)
+[![Consulting](https://img.shields.io/badge/Consulting-000?style=for-the-badge&logo=netlify&logoColor=white)](https://rispermutinda.org/consulting)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/risper-mutuku-1b5647154/)
 [![Instagram](https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gymgirl.codes)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mutindarisper@gmail.com)
