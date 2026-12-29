@@ -104,7 +104,7 @@ React • TypeScript • FastAPI • PostgreSQL • React Query • Sentry
 [![Consulting](https://img.shields.io/badge/Consulting-000?style=for-the-badge&logo=netlify&logoColor=white)](https://rispermutinda.org/consulting)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/risper-mutuku-1b5647154/)
 [![Instagram](https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/gymgirl.codes)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mutindarisper@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mutinda.dev@gmail.com)
 
 
 
