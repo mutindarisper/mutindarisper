@@ -67,6 +67,14 @@ Always learning. Always building. 🌍✨
 
 ---
 
+### 📦 [Rydle](https://getrydle.com/)
+
+A modern delivery management platform that enables businesses to manage orders, assign riders, and provide customers with live delivery tracking.
+
+**Tech Stack**
+
+React • TypeScript • FastAPI • PostgreSQL • React Query • Sentry
+
 ## 🚀 Featured Projects
 
 ### 🎨 [Modulr](https://modulrui.netlify.app/?path=/docs/navigation-avatar--docs)
@@ -79,14 +87,6 @@ React • Storybook • TypeScript • Chromatic
 
 
 ---
-
-### 📦 [Rydle](https://getrydle.com/)
-
-A modern delivery management platform that enables businesses to manage orders, assign riders, and provide customers with live delivery tracking.
-
-**Tech Stack**
-
-React • TypeScript • FastAPI • PostgreSQL • React Query • Sentry
 
 
 
