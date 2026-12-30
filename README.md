@@ -67,6 +67,9 @@ Always learning. Always building. 🌍✨
 
 ---
 
+
+## 🚀 Featured Projects
+
 ### 📦 [Rydle](https://getrydle.com/)
 
 A modern delivery management platform that enables businesses to manage orders, assign riders, and provide customers with live delivery tracking.
@@ -74,8 +77,6 @@ A modern delivery management platform that enables businesses to manage orders, 
 **Tech Stack**
 
 React • TypeScript • FastAPI • PostgreSQL • React Query • Sentry
-
-## 🚀 Featured Projects
 
 ### 🎨 [Modulr](https://modulrui.netlify.app/?path=/docs/navigation-avatar--docs)
 
