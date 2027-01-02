@@ -5,7 +5,7 @@
 
 ### Hey, I'm Risper
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Frontend+Engineer;Building+Products+End-to-End;React+%7C+TypeScript+%7C+FastAPI;Designing+Scalable+Software)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Engineer;Building+Products+End-to-End;React+%7C+TypeScript+%7C+FastAPI;Designing+Scalable+Software)](https://git.io/typing-svg)
 
 **Building scalable software from frontend to backend.**
 
